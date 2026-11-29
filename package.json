@@ -1,0 +1,14 @@
+{
+  "name": "tank-arena",
+  "version": "1.0.0",
+  "description": "2D online top-down tank arena - WebSocket authoritative multiplayer",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "engines": { "node": ">=16" },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
